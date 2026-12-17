@@ -1,0 +1,29 @@
+{
+  "Name": "Simultaneous EEG data with passive motor stimulus from preterm infants",
+  "BIDSVersion": "1.9.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Poppe, Tanya",
+    "Willers Moore, Jucha",
+    "Rupawala, Mohammed",
+    "N. Price, Anthony",
+    "godinez, felipe",
+    "Whitehead, Kimberley",
+    "Dall'orso, Sofia",
+    "Edwards, A David",
+    "Fabrizi, Lorenzo",
+    "Arichi, Tomoki"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.21280452.v1",
+      "DOI": "10.6084/m9.figshare.21280452.v1",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
