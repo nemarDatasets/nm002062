@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T15:04:48+00:00",
+  "generated_at": "2026-12-17T15:26:21+00:00",
   "dataset_id": "nm002062",
   "dataset_title": "Simultaneous EEG data with passive motor stimulus from preterm infants",
   "modality": "eeg",
@@ -210,7 +210,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T150443Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T152616Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -228,30 +228,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "a6276d780bfc025d",
+      "cache_root": "ed1ec217aa4ed392",
       "complete": true
     },
-    "generated_at": "2026-12-17T15:04:43+00:00",
-    "invocation_id": "a643e0a41929422187d7f256c65855a8",
+    "generated_at": "2026-12-17T15:26:16+00:00",
+    "invocation_id": "4a18a911f94c434d9b7246b571400c30",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00022776424884796143,
-        "overview": 0.0006212741136550903,
-        "data_volume": 0.0025043338537216187,
-        "study_overview": 0.256974533200264,
-        "sensor3d": 0.00012609362602233887,
-        "events": 0.009784922003746033,
-        "evoked": 3.337860107421875e-06,
-        "decoding": 2.16066837310791e-06,
-        "drop_grid": 1.6838312149047852e-06,
-        "encoding": 1.9818544387817383e-06,
-        "connectivity": 1.8477439880371094e-06,
-        "config": 0.004647284746170044,
-        "runtime": 0.0001270771026611328
+        "verdict": 0.0002447962760925293,
+        "overview": 0.0006536692380905151,
+        "data_volume": 0.0024680346250534058,
+        "study_overview": 0.25658173859119415,
+        "sensor3d": 0.0001221001148223877,
+        "events": 0.008421480655670166,
+        "evoked": 3.7550926208496094e-06,
+        "decoding": 1.6689300537109375e-06,
+        "drop_grid": 1.9371509552001953e-06,
+        "encoding": 1.9669532775878906e-06,
+        "connectivity": 2.175569534301758e-06,
+        "config": 0.004477202892303467,
+        "runtime": 0.00011497735977172852
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -259,7 +259,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-17T15:04:43+00:00",
+      "recorded_at": "2026-12-17T15:26:16+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -267,19 +267,19 @@
         "cluster": "inline",
         "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 0.9865473061800003,
-      "accounted_s": 0.879616841673851,
-      "overhead_s": 0.10693046450614929,
+      "total_s": 0.9071521311998367,
+      "accounted_s": 0.8009029030799866,
+      "overhead_s": 0.10624922811985016,
       "phases": {
-        "events loading (Study.run)": 0.35177819430828094,
-        "events url map": 0.008760884404182434,
-        "figures build": 0.0008424371480941772,
-        "verdict": 0.0002129077911376953,
-        "report + figures": 0.5180224180221558
+        "events loading (Study.run)": 0.2951342761516571,
+        "events url map": 0.008437469601631165,
+        "figures build": 0.0007461905479431152,
+        "verdict": 0.00019922852516174316,
+        "report + figures": 0.49638573825359344
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T150443Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T152616Z_validation.single.html"
   },
   "failures": []
 }
