@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Simultaneous EEG data with passive motor stimulus from preterm infants",
+  "description": "Simultaneous EEG recordings acquired from preterm infants during passive motor stimulation. The data were converted to BIDS from a Figshare release and consist of 15 recordings (about 1.4 hours). They are preprocessed derivatives, with MR-gradient artifact removal and high-pass, low-pass and notch filtering applied.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Poppe, Tanya": {},
     "Willers Moore, Jucha": {},
@@ -13,6 +17,30 @@
     "Fabrizi, Lorenzo": {},
     "Arichi, Tomoki": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "preterm infants"
+    },
+    {
+      "term": "passive motor stimulation"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
+    },
+    {
+      "term": "Infant, Premature",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.21280452.v1",
@@ -30,14 +58,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Simultaneous EEG data with passive motor stimulus from preterm infants",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "194 MB (32 files)"
   ],
@@ -48,25 +73,9 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains EEG recordings acquired from preterm infants during a passive motor stimulus paradigm. Data were converted to BIDS and comprise 15 recordings totaling approximately 1.4 hours. It supports investigation of early sensorimotor cortical responses in the preterm brain.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "preterm infants"
-    },
-    {
-      "term": "passive motor stimulation"
-    },
-    {
-      "term": "sensorimotor development"
-    },
-    {
-      "term": "neonatal neurophysiology"
-    }
-  ],
-  "source_hash": "937486fa4a348fc8998283434d3785660d5079d1e5e197fd231c999cb1b815b0"
+  "methods_description": "EEG was recorded simultaneously with fMRI in preterm infants during passive motor stimulus. The upstream release was preprocessed with MR-gradient artifact removal, high-pass, low-pass and notch filtering.",
+  "source_hash": "53ea54193876ad951afcf315ef3ba03e9c81ae9ec97a6fcbfaeccbdf797e2632"
 }
