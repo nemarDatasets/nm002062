@@ -1,8 +1,8 @@
 {
   "Name": "Simultaneous EEG data with passive motor stimulus from preterm infants",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.0",
-  "DatasetType": "raw",
+  "Version": "1.0.1",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Poppe, Tanya",
