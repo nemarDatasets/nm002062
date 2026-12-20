@@ -1,7 +1,7 @@
 {
   "Name": "Simultaneous EEG data with passive motor stimulus from preterm infants",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -24,6 +24,20 @@
     }
   ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "Approved by the UK NHS National Research Ethics Service (West London Research Ethics Committee, REC reference 12/LO/1247) in accordance with the Declaration of Helsinki; written informed parental/guardian consent was obtained for all participating infants (Poppe et al., bioRxiv doi:10.1101/2022.09.23.509234)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.21280452.v1",
+    "https://doi.org/10.1101/2022.09.23.509234"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "BrainVision Analyzer 2 (upstream preprocessing by authors)",
+      "Description": "0.2 Hz high-pass filter, 25-TR sliding window MR gradient artifact template subtraction after excluding TRs with visible motion, 40 Hz low-pass filter, 50 Hz notch filter, and removal of noisy or reference-bridged electrodes."
+    },
+    {
+      "Name": "NEMAR BIDS conversion",
+      "Description": "Conversion of the preprocessed Figshare release (10.6084/m9.figshare.21280452.v1) to BIDS BrainVision format."
+    }
   ]
 }

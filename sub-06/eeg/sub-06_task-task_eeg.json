@@ -1,12 +1,29 @@
 {
     "TaskName": "task",
     "Manufacturer": "Brain Products",
-    "PowerLineFrequency": "n/a",
+    "PowerLineFrequency": 50,
     "SamplingFrequency": 512.0,
-    "SoftwareFilters": "n/a",
+    "SoftwareFilters": {
+        "HighPass": {
+            "CutoffFrequency": 0.2,
+            "Units": "Hz"
+        },
+        "LowPass": {
+            "CutoffFrequency": 40.0,
+            "Units": "Hz"
+        },
+        "Notch": {
+            "Frequency": 50.0,
+            "Units": "Hz"
+        },
+        "MRGradientArtifactRemoval": {
+            "Software": "BrainVision Analyzer 2",
+            "Method": "25-TR sliding window template subtraction"
+        }
+    },
     "RecordingDuration": 140.998046875,
     "RecordingType": "continuous",
-    "EEGReference": "n/a",
+    "EEGReference": "FCz",
     "EEGGround": "n/a",
     "EEGPlacementScheme": "n/a",
     "EEGChannelCount": 19,
