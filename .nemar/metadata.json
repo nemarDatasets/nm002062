@@ -2,24 +2,38 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG data with passive motor stimulus from preterm infants",
-  "description": "Simultaneous EEG recordings acquired from preterm infants during passive motor stimulation. The data were converted to BIDS from a Figshare release and consist of 15 recordings (about 1.4 hours). They are preprocessed derivatives, with MR-gradient artifact removal and high-pass, low-pass and notch filtering applied.",
+  "description": "This dataset contains 15 simultaneous EEG recordings, acquired during EEG-fMRI, from preterm infants receiving passive 1 Hz right-wrist flexion-extension stimulation. It is a BIDS derivative of the preprocessed Figshare release, with MR gradient artifact removal, filtering and removal of noisy electrodes already applied. The recordings were made to study the neurophysiological basis of hemodynamic responses in the developing brain. Only the EEG data are included, not the fMRI data.",
+  "methods_description": "EEG was recorded at 512 Hz with FCz as reference while the infants were in the MR scanner (TR 1.5 s) and received blocks of passive right-wrist flexion-extension stimulation. Preprocessing in BrainVision Analyzer 2 comprised a 0.2 Hz high-pass filter, MR gradient artifact removal by 25-TR sliding-window template subtraction, a 40 Hz low-pass filter, a 50 Hz notch filter, and removal of noisy or reference-bridged electrodes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
-    "Poppe, Tanya": {},
+    "Poppe, Tanya": {
+      "orcid": "0000-0001-8781-0863"
+    },
     "Willers Moore, Jucha": {},
     "Rupawala, Mohammed": {},
     "N. Price, Anthony": {},
     "godinez, felipe": {},
-    "Whitehead, Kimberley": {},
+    "Whitehead, Kimberley": {
+      "orcid": "0000-0002-9787-6038"
+    },
     "Dall'orso, Sofia": {},
-    "Edwards, A David": {},
-    "Fabrizi, Lorenzo": {},
-    "Arichi, Tomoki": {}
+    "Edwards, A David": {
+      "orcid": "0000-0003-4801-7066"
+    },
+    "Fabrizi, Lorenzo": {
+      "orcid": "0000-0002-9582-0727"
+    },
+    "Arichi, Tomoki": {
+      "orcid": "0000-0002-3550-1644"
+    }
   },
   "keywords": [
     {
       "term": "EEG"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
     },
     {
       "term": "preterm infants"
@@ -28,12 +42,7 @@
       "term": "passive motor stimulation"
     },
     {
-      "term": "simultaneous EEG-fMRI"
-    },
-    {
-      "term": "Infant, Premature",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
+      "term": "neonatal brain development"
     },
     {
       "term": "Electroencephalography",
@@ -56,6 +65,11 @@
       "identifier": "https://nemar.org/dataset/nm002062",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2022.09.23.509234",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -76,6 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "EEG was recorded simultaneously with fMRI in preterm infants during passive motor stimulus. The upstream release was preprocessed with MR-gradient artifact removal, high-pass, low-pass and notch filtering.",
-  "source_hash": "53ea54193876ad951afcf315ef3ba03e9c81ae9ec97a6fcbfaeccbdf797e2632"
+  "source_hash": "6e0902ca708fc218e7a99bee3a13961c1d2bc26aec7d60cdef4d1e93647f32ee"
 }
