@@ -1,7 +1,7 @@
 {
   "Name": "Simultaneous EEG data with passive motor stimulus from preterm infants",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [

@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+  - Normalized the events.tsv `value` column to `n/a` across all 15 recordings (and updated `*_events.json` and `README`), resolving per-recording MNE-BIDS integer code collisions while preserving all canonical `trial_type` labels.
+
 1.0.2	2026-12-20
   - Updated EEG sidecars (sub-01 to sub-15) with PowerLineFrequency 50, EEGReference FCz and SoftwareFilters (0.2 Hz high-pass, 40 Hz low-pass, 50 Hz notch, MR gradient artifact removal).
   - Replaced the ethics statement with the NHS West London REC approval (12/LO/1247).

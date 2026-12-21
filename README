@@ -24,7 +24,7 @@ The `*_eeg.json` sidecars record these values under `SoftwareFilters` and `EEGRe
 
 ## Events
 
-Each `sub-*/eeg/*_task-task_events.tsv` lists events with `onset`, `duration`, `sample`, `value`, and `trial_type` (documented in the accompanying `*_task-task_events.json` sidecar). Trial-type labels across all 15 recordings include `R128` (`3244`) and `R128_f` (1.5 s fMRI volume TR triggers matching `TR: 1500 ms` in Figshare `10.6084/m9.figshare.21280452.v1`), `Sync On` (`4225`) and `Sync Off` (`204`) external synchronization triggers during blocks of 1 Hz passive right-wrist flexion-extension stimulation, `Bad Gradient` (`385`), `Bad Min-Max` (`503`), `boundary` (`15`), and recording annotations.
+Each `sub-*/eeg/*_task-task_events.tsv` lists events with `onset`, `duration`, `sample`, `value`, and `trial_type` (documented in the accompanying `*_task-task_events.json` sidecar; `value` is set to `n/a` across all 15 recordings so per-recording MNE-BIDS alphabetical indices do not collide, while canonical event categories are preserved in `trial_type`). Trial-type labels across all 15 recordings include `R128` (`3244`) and `R128_f` (1.5 s fMRI volume TR triggers matching `TR: 1500 ms` in Figshare `10.6084/m9.figshare.21280452.v1`), `Sync On` (`4225`) and `Sync Off` (`204`) external synchronization triggers during blocks of 1 Hz passive right-wrist flexion-extension stimulation, `Bad Gradient` (`385`), `Bad Min-Max` (`503`), `boundary` (`15`), and recording annotations.
 
 ## Ethics
 
