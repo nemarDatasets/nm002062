@@ -1,33 +1,22 @@
 {
     "participant_id": {
-        "Description": "Unique participant identifier"
-    },
-    "age": {
-        "Description": "Age of the participant at time of testing",
-        "Units": "years"
+        "Description": "Unique participant identifier; one label per infant."
     },
     "sex": {
-        "Description": "Sex of the participant",
+        "Description": "Sex of the infant, from the demographics table in the Figshare record.",
         "Levels": {
             "F": "female",
-            "M": "male",
-            "O": "other"
+            "M": "male"
         }
     },
-    "hand": {
-        "Description": "Handedness of the participant",
-        "Levels": {
-            "R": "right",
-            "L": "left",
-            "A": "ambidextrous"
-        }
+    "gestational_age_birth": {
+        "Description": "Gestational age at birth, written as completed weeks+days (for example 33+5 is 33 weeks and 5 days)."
     },
-    "weight": {
-        "Description": "Body weight of the participant",
-        "Units": "kg"
+    "postmenstrual_age_scan": {
+        "Description": "Postmenstrual age at the EEG-fMRI recording, written as completed weeks+days."
     },
-    "height": {
-        "Description": "Body height of the participant",
-        "Units": "m"
+    "postnatal_age": {
+        "Description": "Postnatal age at the EEG-fMRI recording.",
+        "Units": "days"
     }
 }

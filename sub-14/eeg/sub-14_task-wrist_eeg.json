@@ -1,0 +1,36 @@
+{
+    "TaskName": "wrist",
+    "Manufacturer": "Brain Products",
+    "PowerLineFrequency": 50,
+    "SamplingFrequency": 512.0,
+    "SoftwareFilters": {
+        "HighPass": {
+            "CutoffFrequency": 0.2,
+            "Units": "Hz"
+        },
+        "LowPass": {
+            "CutoffFrequency": 40.0,
+            "Units": "Hz"
+        },
+        "Notch": {
+            "Frequency": 50.0,
+            "Units": "Hz"
+        },
+        "MRGradientArtifactRemoval": {
+            "Software": "BrainVision Analyzer 2",
+            "Method": "25-TR sliding window template subtraction"
+        }
+    },
+    "RecordingDuration": 376.498046875,
+    "RecordingType": "continuous",
+    "EEGReference": "FCz",
+    "EEGGround": "n/a",
+    "EEGPlacementScheme": "n/a",
+    "EEGChannelCount": 19,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 1,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "TaskDescription": "Passive stimulation during natural sleep: an MR-compatible robotic device flexed and extended the right wrist at 1 Hz for 7.5 to 10.5 s per block, with 21 to 24 s between blocks."
+}

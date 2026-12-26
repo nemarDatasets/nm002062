@@ -1,3 +1,10 @@
+1.0.5	2026-12-26
+  - Replaced the all-n/a adult demographic columns with sex, gestational age, postmenstrual age and postnatal age from the Figshare demographics table.
+  - Renamed the placeholder task label to task-wrist and added TaskDescription.
+  - Typed the ECG channel as ECG in 14 recordings and corrected EEGChannelCount and ECGChannelCount; set the EEG channel cutoffs to the documented 0.2 and 40 Hz.
+  - Replaced the ethics statement with the exact wording of the preprint; the committee name given in 1.0.2 was not in the source.
+  - Corrected the README description of the Sync On and Sync Off markers and added the acquisition and stimulus description.
+
 1.0.4	2026-12-26
   - Added a Source section to the README citing the Figshare DOI and URL, and added .gitattributes so derivatives/neuralreport/ stays in regular Git.
 

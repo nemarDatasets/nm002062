@@ -1,0 +1,30 @@
+{
+    "onset": {
+        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+        "Units": "s"
+    },
+    "sample": {
+        "Description": "The event onset time in number of sampling points.First sample is 0."
+    },
+    "value": {
+        "Description": "Not used; n/a in every row. The marker label is in trial_type."
+    },
+    "trial_type": {
+        "Description": "Marker label from the upstream EEGLAB file. One-off labels such as 'hr 155' are free-text comments in the upstream file.",
+        "Levels": {
+            "R128": "fMRI volume marker (one per 1.5 s TR)",
+            "R128_f": "Response-type marker spaced at the 1.5 s TR; the _f suffix is not explained upstream",
+            "Sync On": "Upstream SyncStatus marker (not a stimulus marker)",
+            "Sync Off": "Upstream SyncStatus marker (not a stimulus marker)",
+            "Bad Gradient": "Interval marked bad upstream (gradient criterion)",
+            "Bad Min-Max": "Interval marked bad upstream (min-max criterion)",
+            "Multiple": "Interval marked bad upstream (multiple criteria)",
+            "Userdefined": "Interval marked bad upstream (user defined)",
+            "boundary": "Start of a recording segment"
+        }
+    }
+}

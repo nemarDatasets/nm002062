@@ -1,16 +1,16 @@
-participant_id	age	sex	hand	weight	height
-sub-01	n/a	n/a	n/a	n/a	n/a
-sub-02	n/a	n/a	n/a	n/a	n/a
-sub-03	n/a	n/a	n/a	n/a	n/a
-sub-04	n/a	n/a	n/a	n/a	n/a
-sub-05	n/a	n/a	n/a	n/a	n/a
-sub-06	n/a	n/a	n/a	n/a	n/a
-sub-07	n/a	n/a	n/a	n/a	n/a
-sub-08	n/a	n/a	n/a	n/a	n/a
-sub-09	n/a	n/a	n/a	n/a	n/a
-sub-10	n/a	n/a	n/a	n/a	n/a
-sub-11	n/a	n/a	n/a	n/a	n/a
-sub-12	n/a	n/a	n/a	n/a	n/a
-sub-13	n/a	n/a	n/a	n/a	n/a
-sub-14	n/a	n/a	n/a	n/a	n/a
-sub-15	n/a	n/a	n/a	n/a	n/a
+participant_id	sex	gestational_age_birth	postmenstrual_age_scan	postnatal_age
+sub-01	F	33+5	34+1	4
+sub-02	M	33+3	34+2	7
+sub-03	F	31+3	32+6	11
+sub-04	M	31+3	33+2	14
+sub-05	F	34+1	34+2	2
+sub-06	M	30+4	31+4	8
+sub-07	M	30+4	31+4	8
+sub-08	M	30+4	34+1	26
+sub-09	M	32+0	33+0	8
+sub-10	M	33+2	33+5	4
+sub-11	M	35+1	35+6	6
+sub-12	F	35+1	36+0	7
+sub-13	M	31+4	34+4	23
+sub-14	F	32+6	34+0	9
+sub-15	M	29+2	31+5	18

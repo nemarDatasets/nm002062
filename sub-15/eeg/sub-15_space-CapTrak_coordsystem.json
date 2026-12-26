@@ -1,7 +1,7 @@
 {
     "EEGCoordinateSystem": "CapTrak",
     "EEGCoordinateUnits": "m",
-    "EEGCoordinateSystemDescription": "The X-axis goes from the left preauricular point (LPA) through the right preauricular point (RPA). The Y-axis goes orthogonally to the X-axis through the nasion (NAS). The Z-axis goes orthogonally to the XY-plane through the vertex of the head. This corresponds to a \"RAS\" orientation with the origin of the coordinate system approximately between the ears. See Appendix VIII in the BIDS specification.",
+    "EEGCoordinateSystemDescription": "Idealized template positions taken from the upstream EEGLAB files (unit sphere, scaled to a 0.1 m radius); they were not digitized on the infants and do not reflect their head size. The X-axis goes from the left preauricular point (LPA) through the right preauricular point (RPA). The Y-axis goes orthogonally to the X-axis through the nasion (NAS). The Z-axis goes orthogonally to the XY-plane through the vertex of the head. This corresponds to a \"RAS\" orientation with the origin of the coordinate system approximately between the ears. See Appendix VIII in the BIDS specification.",
     "AnatomicalLandmarkCoordinates": {
         "NAS": [
             0.0,
