@@ -68,3 +68,7 @@ sub-01/ ... sub-15/
     sub-XX_space-CapTrak_electrodes.tsv
     sub-XX_space-CapTrak_electrodes.json
 ```
+
+## Source
+
+Converted from the Figshare record https://doi.org/10.6084/m9.figshare.21280452.v1 (DOI 10.6084/m9.figshare.21280452.v1, version 1). The same DOI and URL are given in `dataset_description.json` (`SourceDatasets`) and in `CHANGES`.

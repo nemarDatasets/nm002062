@@ -1,3 +1,6 @@
+1.0.4	2026-12-26
+  - Added a Source section to the README citing the Figshare DOI and URL, and added .gitattributes so derivatives/neuralreport/ stays in regular Git.
+
 1.0.3	2026-12-21
   - Normalized the events.tsv `value` column to `n/a` across all 15 recordings (and updated `*_events.json` and `README`), resolving per-recording MNE-BIDS integer code collisions while preserving all canonical `trial_type` labels.
 
