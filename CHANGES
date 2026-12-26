@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+  - Recorded here a change made with 1.0.5: derivatives/neuralreport/report.html was regenerated and is stored in plain Git, replacing a reference to a file that was missing from NEMAR storage.
+
 1.0.5	2026-12-26
   - Replaced the all-n/a adult demographic columns with sex, gestational age, postmenstrual age and postnatal age from the Figshare demographics table.
   - Renamed the placeholder task label to task-wrist and added TaskDescription.
