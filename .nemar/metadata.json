@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG data with passive motor stimulus from preterm infants",
-  "description": "This BIDS derivative dataset contains 15 preprocessed EEG recordings from preterm infants, acquired simultaneously with fMRI during passive 1 Hz right-wrist flexion-extension stimulation. The recordings were converted to BIDS BrainVision format from the authors' Figshare release. They have had MR gradient artifacts removed and have been filtered. Only the EEG data are included; the fMRI data are not part of this release.",
-  "methods_description": "EEG was recorded simultaneously with fMRI (TR 1500 ms) during blocks of passive right-wrist flexion-extension at 1 Hz, with FCz as the reference. Upstream preprocessing in BrainVision Analyzer 2 comprised a 0.2 Hz high-pass filter, MR gradient artifact removal by 25-TR sliding-window template subtraction, a 40 Hz low-pass filter, a 50 Hz notch filter, and removal of noisy or reference-bridged electrodes.",
+  "description": "Simultaneous EEG recordings from 15 preterm infants acquired during fMRI while an MR-compatible robotic device passively flexed and extended the right wrist. The EEG was preprocessed by the original authors, including MR gradient artifact removal and filtering, and converted to BIDS from a Figshare release. The data support investigation of the neurophysiological basis of hemodynamic responses in the developing brain before term-equivalent age.",
+  "methods_description": "Infants were scanned during natural sleep on a 3T Philips Achieva scanner (TR 1500 ms) while EEG was recorded with neonatal 25-electrode caps and an MR-compatible Brain Products system referenced to FCz. A robotic device delivered blocks of 1 Hz passive wrist flexion-extension lasting 7.5 to 10.5 s, with 21 to 24 s between blocks. Preprocessing in BrainVision Analyzer 2 comprised a 0.2 Hz high-pass filter, 25-TR sliding-window gradient artifact subtraction, 40 Hz low-pass and 50 Hz notch filters, and removal of noisy or reference-bridged electrodes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -48,6 +48,11 @@
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Infant, Premature",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
     }
   ],
   "related_identifiers": [
@@ -69,7 +74,7 @@
     {
       "identifier": "10.1101/2022.09.23.509234",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -90,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "74d0d474a5c4cc32a44bcce60c4d7a9cd9c479c8f920db87ac28a1bcaf880988"
+  "source_hash": "ec975ccaf6416e5b79654df3b6862bc452853a3d617dbf22735266fb624c397c"
 }
