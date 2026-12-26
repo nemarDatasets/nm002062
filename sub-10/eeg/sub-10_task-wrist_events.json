@@ -14,17 +14,6 @@
         "Description": "Not used; n/a in every row. The marker label is in trial_type."
     },
     "trial_type": {
-        "Description": "Marker label from the upstream EEGLAB file. One-off labels such as 'hr 155' are free-text comments in the upstream file.",
-        "Levels": {
-            "R128": "fMRI volume marker (one per 1.5 s TR)",
-            "R128_f": "Response-type marker spaced at the 1.5 s TR; the _f suffix is not explained upstream",
-            "Sync On": "Upstream SyncStatus marker (not a stimulus marker)",
-            "Sync Off": "Upstream SyncStatus marker (not a stimulus marker)",
-            "Bad Gradient": "Interval marked bad upstream (gradient criterion)",
-            "Bad Min-Max": "Interval marked bad upstream (min-max criterion)",
-            "Multiple": "Interval marked bad upstream (multiple criteria)",
-            "Userdefined": "Interval marked bad upstream (user defined)",
-            "boundary": "Start of a recording segment"
-        }
+        "Description": "Marker label from the upstream EEGLAB file. One-off labels such as 'hr 155' are free-text comments in the upstream file. Recurring labels: R128 = fMRI volume marker (one per 1.5 s TR); R128_f = Response-type marker spaced at the 1.5 s TR; the _f suffix is not explained upstream; Sync On = Upstream SyncStatus marker (not a stimulus marker); Sync Off = Upstream SyncStatus marker (not a stimulus marker); Bad Gradient = Interval marked bad upstream (gradient criterion); Bad Min-Max = Interval marked bad upstream (min-max criterion); Multiple = Interval marked bad upstream (multiple criteria); Userdefined = Interval marked bad upstream (user defined); boundary = Start of a recording segment. Suffixed variants such as R128_M are kept as released; the suffixes are not explained upstream."
     }
 }
