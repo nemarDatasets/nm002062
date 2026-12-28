@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG data with passive motor stimulus from preterm infants",
-  "description": "Simultaneous EEG-fMRI recordings from 15 preterm infants during passive right-wrist flexion-extension delivered by an MR-compatible robotic device. EEG was acquired with neonatal 25-electrode caps during natural sleep and preprocessed by the original authors, including MR gradient artifact removal and filtering. The dataset supports study of the neurophysiological basis of hemodynamic responses in the developing brain around the time of normal birth.",
-  "methods_description": "Infants were scanned during natural sleep after feeding on a 3T Philips Achieva scanner (TR 1500 ms). A robotic device on the right wrist delivered blocks of 1 Hz passive flexion-extension, each lasting 7.5-10.5 s, with 21-24 s between blocks. EEG was recorded with 25-electrode neonatal caps (EASYCAP, Brain Products) referenced to FCz at 512 Hz. Preprocessing in BrainVision Analyzer 2 comprised a 0.2 Hz high-pass filter, 25-TR sliding-window gradient artifact subtraction, 40 Hz low-pass and 50 Hz notch filters, and removal of noisy or bridged electrodes.",
+  "description": "Simultaneous EEG-fMRI recordings from 15 preterm infants during passive wrist flexion-extension delivered by an MR-compatible robotic device. Infants were scanned during natural sleep. The release is a BIDS derivative of a Figshare deposit. It contains EEG already preprocessed by the authors, with gradient artifact removal and filtering, plus basic demographics (sex, gestational, postmenstrual and postnatal age). The data support investigation of the neurophysiological basis of hemodynamic responses in the developing brain.",
+  "methods_description": "EEG was recorded with neonatal 25-electrode caps on an MR-compatible Brain Products system, referenced to FCz, during fMRI on a 3T Philips Achieva scanner (TR 1500 ms). A robotic device delivered blocks of 1 Hz passive right-wrist flexion-extension (7.5-10.5 s blocks, 21-24 s apart, up to 24 blocks). Preprocessing in BrainVision Analyzer 2 comprised a 0.2 Hz high-pass filter, 25-TR sliding-window gradient artifact subtraction, 40 Hz low-pass and 50 Hz notch filtering, and removal of noisy or bridged electrodes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,17 +42,12 @@
       "term": "passive motor stimulation"
     },
     {
-      "term": "neurovascular coupling"
+      "term": "neonatal brain development"
     },
     {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Infant, Premature",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
     }
   ],
   "related_identifiers": [
@@ -83,7 +78,7 @@
     "eeg"
   ],
   "sizes": [
-    "194 MB (32 files)"
+    "194 MB (16 files)"
   ],
   "formats": [
     ".eeg",
@@ -95,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8cd3b6efd4eba2f375945bffc2d59691f162cd94127ea5e416ba42dcc15b6f0b"
+  "source_hash": "b7945ea1dcc33d823cfc7b1868f940c277430ce334a463503b0181a3c2c4fc35"
 }
